@@ -1,0 +1,39 @@
+/* ------ Navbar Animation ------ */
+#navbar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 95px;
+  display: flex;
+  background-color: #fff;
+
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #fff;
+  align-items: center;
+  justify-content: space-evenly;
+  z-index: 60;
+  transform: translateY (0);
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#navbar.nav--hidden {
+  transform: translateY(-100%);
+}
+
+#collapsibleNavbar {
+  width: 100%;
+}
+
+#navbar-elements {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  font-size: 23px;
+  width: 100%;
+}
+
+#logo-png {
+  width: 100px;
+  height: 100px;
+}
