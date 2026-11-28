@@ -38,3 +38,27 @@
   width: 100px;
   height: 100px;
 }
+/* ----------- FONTS ---------------- */
+
+.fraunces {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 650;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+
+.roboto-text {
+  font-family: "Roboto Mono", monospace;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.cursive-text {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
