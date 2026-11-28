@@ -9,6 +9,18 @@
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
       rel="stylesheet" />
+
+    <!-- FONTS -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:...&family=Caveat:wght@700&...&display=swap"
+      rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet" />
   </head>
   <body>
     <nav class="navbar navbar-expand-sm" id="navbar">
@@ -36,6 +48,37 @@
         </div>
       </div>
     </nav>
+
+    <header>
+      <h1 class="fontstyle1">Fundraiser Events</h1>
+      <h2 class="fontstyle2">
+        Every event gets us one step closer to take off
+      </h2>
+      <p class="fontstylep">
+        Come out to these events and help send 24 kids to vietnam. Pick a
+        events, bring a friend, and add it to your calendar. Also please
+        consider donating to us using the donate feature below:
+      </p>
+    </header>
+
+    <section class="events-section">
+      <center>
+        <div class="progress-container">
+          <span class="nums"
+            ><small>RAISED</small>$<span id="raised">0</span></span
+          >
+          <span style="text-align: right" class="nums"
+            ><small>GOAL</small>$<span id="goal">60,000</span></span
+          >
+          <div class="tracker">
+            <div class="progress-bar" id="progress-bar"></div>
+            <div class="plane-marker" id="plane-marker" aria-hidden="true">
+              ✈
+            </div>
+          </div>
+        </div>
+      </center>
+    </section>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
     <script src="../JS/events.js"></script>
