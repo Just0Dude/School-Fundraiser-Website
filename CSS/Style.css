@@ -55,17 +55,23 @@ header p {
 .passBox {
   width: 50%;
   height: 300px;
-  background-color: #fbf8f2;
-  border-radius: 30px;
+  background-color: rgb(15, 89, 145);
+  border-radius: 20px;
+
   /* margin: -50px; */
 }
 .childPassBox {
   width: 95%;
   height: 295px;
-  background-color: #fbf8f2;
-  border-color: #000000;
-  border: 2px solid rgb(13, 20, 20);
-  border-radius: 30px;
+  background-color: rgb(15, 89, 145);
+  border-color: #ffffff;
+  border: 0.25px solid rgb(255, 255, 255);
+  border-radius: 20px;
+}
+.childPassBox h5 {
+  color: rgb(174, 207, 222);
+  font-size: 10px;
+  padding: 10px;
 }
 .fundSec {
   background-color: rgb(215, 240, 238);
