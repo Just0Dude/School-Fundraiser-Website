@@ -1,13 +1,13 @@
 /* ------ HEADER STYLES ------ */
 header {
   padding-left: 50px;
-  margin-top: 100px;
+  margin-top: 95px;
   background-color: #bceaef;
-  height: 450px;
+  height: 400px;
 }
 
 .fontstyle1 {
-  font-size: 74px;
+  font-size: 76px;
   font-family: "Fraunces", serif;
   font-weight: 650;
   font-style: normal;
@@ -17,33 +17,41 @@ header {
 }
 
 .fontstyle2 {
-  font-size: 42px;
+  font-size: 44px;
   font-family: "Caveat", cursive;
 }
 
-.fontstylep {
-  font-size: 20px;
+.fontstyleP {
+  font-size: 22px;
   font-family: "Work Sans";
 }
 
-/* ------ PROGRESS SECTION ------ */
+/* ------ EVENT DETAILS ------ */
 
 .events-section {
   background-color: #00a5b1;
+  height: 10000px;
 }
 
-.progress-container {
-  position: relative;
-  z-index: 2;
-  top: -150px;
+.event-detail {
   display: flex;
-  border: 1.5px solid #1697ab;
-  padding: 18px;
-  background-color: #107787;
-  width: 680px;
-  height: 500px;
-  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.48);
-  border-radius: 15px;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  min-width: 220px;
+  min-height: 100px;
+  border-radius: 10px;
+  border: 1px solid #fff;
+  background-color: #fff;
+  color: #127a84;
+  padding: 15px;
+}
+
+.event-details {
+  gap: 30px;
+  margin-top: 25px;
+  display: flex;
+  flex-direction: row;
 }
 
 .nums {
@@ -60,4 +68,16 @@ header {
   font-weight: 400;
   font-size: 14px;
   color: rgb(163, 226, 255);
+}
+
+.fontstyleS {
+  color: grey;
+  font-size: 14px;
+  font-family: "Work Sans";
+}
+
+.fontstyleN {
+  font-family: "Space Mono", monospace;
+  font-size: 35px;
+  font-weight: 700;
 }

@@ -11,23 +11,49 @@
   backdrop-filter: blur(10px);
   border-bottom: 1px solid #fff;
   align-items: center;
-  justify-content: space-evenly;
+  justify-content: space-between;
   z-index: 60;
   transform: translateY (0);
   transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  flex-direction: row;
 }
 
 #navbar.nav--hidden {
   transform: translateY(-100%);
 }
 
-#collapsibleNavbar {
-  width: 100%;
+/* ------ Navbar Toggler Animation ------ */
+.navbar-toggler {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
 }
 
+.navbar-toggler .bar {
+  width: 22px;
+  height: 2px;
+  background: #222;
+  transition:
+    transform 0.3s ease,
+    opacity 0.2s ease;
+}
+
+.navbar-toggler:not(.collapsed) .bar:nth-child(1) {
+  transform: translateY(6px) rotate(46deg);
+}
+
+.navbar-toggler:not(.collapsed) .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar-toggler:not(.collapsed) .bar:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+/* ------ Link Styles ------ */
 #navbar-elements {
   display: flex;
-  justify-content: flex-end;
   gap: 10px;
   font-size: 23px;
   width: 100%;
@@ -35,11 +61,13 @@
 }
 
 #logo-png {
-  width: 100px;
-  height: 100px;
+  display: flex;
+  justify-self: flex-start;
+  width: 95px;
+  height: 95px;
 }
-/* ----------- FONTS ---------------- */
 
+/* ------ FONTS ------ */
 .fraunces {
   font-family: "Fraunces", serif;
   font-optical-sizing: auto;

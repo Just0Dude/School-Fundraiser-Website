@@ -4,15 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Events</title>
-    <link rel="stylesheet" href="../CSS/event.css" />
-    <link rel="stylesheet" href="../CSS/global.css" />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
       rel="stylesheet" />
+    <link rel="stylesheet" href="../CSS/event.css" />
+    <link rel="stylesheet" href="../CSS/global.css" />
 
     <!-- FONTS -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:...&family=Caveat:wght@700&...&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
@@ -25,13 +25,18 @@
   <body>
     <nav class="navbar navbar-expand-sm" id="navbar">
       <img src="../Images/Brooklyn_Nexus_High_School_Logo.png" id="logo-png" />
-      <div class="container-fluid g-0 m-0">
+      <div class="g-0 m-0">
         <button
           class="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
-          data-bs-target="#collapsibleNavbar">
-          <span class="navbar-toggler-icon"></span>
+          data-bs-target="#collapsibleNavbar"
+          aria-controls="collapsibleNavbar"
+          aria-label="Toggle navigation"
+          aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
         </button>
         <div class="collapse navbar-collapse" id="collapsibleNavbar">
           <ul class="navbar-nav" id="navbar-elements">
@@ -42,7 +47,10 @@
               <a class="nav-link" href="">Events</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="">Donation</a>
+              <a class="nav-link" href="">Merch</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="">Donate</a>
             </li>
           </ul>
         </div>
@@ -54,29 +62,29 @@
       <h2 class="fontstyle2">
         Every event gets us one step closer to take off
       </h2>
-      <p class="fontstylep">
+      <p class="fontstyleP">
         Come out to these events and help send 24 kids to vietnam. Pick a
-        events, bring a friend, and add it to your calendar. Also please
-        consider donating to us using the donate feature below:
+        events, bring a friend, and add it to your calendar.
       </p>
+      <div class="event-details">
+        <div class="event-detail">
+          <h2 class="fontstyleN">0</h2>
+          <span class="fontstyleS">UPCOMMING EVENTS</span>
+        </div>
+        <div class="event-detail">
+          <h2 class="fontstyleN">$0</h2>
+          <span class="fontstyleS">COMBINED GOAl</span>
+        </div>
+        <div class="event-detail">
+          <h2 class="fontstyleN">0</h2>
+          <span class="fontstyleS">VOLUNTEERS</span>
+        </div>
+      </div>
     </header>
 
     <section class="events-section">
       <center>
-        <div class="progress-container">
-          <span class="nums"
-            ><small>RAISED</small>$<span id="raised">0</span></span
-          >
-          <span style="text-align: right" class="nums"
-            ><small>GOAL</small>$<span id="goal">60,000</span></span
-          >
-          <div class="tracker">
-            <div class="progress-bar" id="progress-bar"></div>
-            <div class="plane-marker" id="plane-marker" aria-hidden="true">
-              ✈
-            </div>
-          </div>
-        </div>
+        <div class="timer-container"></div>
       </center>
     </section>
 

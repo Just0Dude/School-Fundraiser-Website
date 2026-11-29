@@ -60,19 +60,6 @@ header p {
 
   /* margin: -50px; */
 }
-.childPassBox {
-  width: 95%;
-  height: 295px;
-  background-color: rgb(15, 89, 145);
-  border-color: #ffffff;
-  border: 0.25px solid rgb(255, 255, 255);
-  border-radius: 20px;
-}
-.childPassBox h5 {
-  color: rgb(174, 207, 222);
-  font-size: 10px;
-  padding: 10px;
-}
 .fundSec {
   background-color: rgb(215, 240, 238);
   height: 500px;
@@ -116,4 +103,42 @@ header p {
   height: 300px;
   background-color: rgb(13, 20, 20);
   border-radius: 30px;
+}
+
+h1 {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 650;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+h5 {
+  font-family: "Roboto Mono", monospace;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.fraunces {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 650;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+
+.roboto-text {
+  font-family: "Roboto Mono", monospace;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.cursive-text {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
 }
