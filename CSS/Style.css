@@ -1,22 +1,33 @@
-header {
-  min-height: calc(100vh - 95px);
-
-  margin-top: 95px;
-  background-color: rgb(164, 221, 228);
+.mainHeader {
   padding-top: 50px;
   padding-left: 70px;
-  padding-right: 40px;
+  padding-right: 70px;
+  padding-bottom: 50px;
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 575px) {
+  .mainHeader {
+    padding-top: 50px;
+    padding-left: 70px;
+    padding-right: 40px;
+    padding-bottom: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
 }
 header h1 {
   font-size: 60px;
   padding-right: 3px;
 }
 .headerContent {
-  min-height: calc(100vh - 95px);
-  align-self: stretch;
+  height: min-content;
+
   display: flex;
   flex-direction: column;
 }
+
 header p {
   font-size: 15px;
   width: 70%;
@@ -53,13 +64,25 @@ header p {
 }
 
 .passBox {
-  width: 50%;
-  height: 300px;
+  flex: 1;
+
   background-color: rgb(15, 89, 145);
   border-radius: 20px;
-
-  /* margin: -50px; */
 }
+
+/* .passBox::after {
+  width: 95%;
+  height: 95%;
+  background-color: rgb(15, 89, 145);
+  border-color: #ffffff;
+  border: 0.25px solid rgb(255, 255, 255);
+  border-radius: 20px;
+}
+.childPassBox h5 {
+  color: rgb(174, 207, 222);
+  font-size: 10px;
+  padding: 10px;
+}  */
 .fundSec {
   background-color: rgb(215, 240, 238);
   height: 500px;

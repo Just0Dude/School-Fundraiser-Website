@@ -66,6 +66,13 @@
   width: 95px;
   height: 95px;
 }
+/* --------HEADER--------- */
+header {
+  min-height: calc(100vh - 95px);
+  margin-top: 95px;
+  background-color: rgb(164, 221, 228);
+  display: flex;
+}
 
 /* ------ FONTS ------ */
 .fraunces {
